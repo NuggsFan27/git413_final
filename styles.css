@@ -1,0 +1,352 @@
+/* ---------- GLOBAL RESET ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Futura", sans-serif;
+  background: #f4f4f4;
+  color: #111;
+  line-height: 1.6;
+}
+
+/* ---------- HEADER ---------- */
+/* ---------- HEADER ---------- */
+header {
+    background: #4c97ff;
+    padding: 20px;
+  }
+  
+  /* Nav: centered content */
+  nav {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;   /* centers logo + links */
+    gap: 60px;
+    flex-wrap: wrap;           /* allows wrap on small screens */
+  }
+  
+  /* Logo image */
+  .logo {
+    height: 55px;
+    width: auto;
+  }
+  
+  /* Nav links */
+  nav ul {
+    display: flex;
+    list-style: none;
+    gap: 60px;
+  }
+  
+  nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 28px;
+    font-weight: 700;
+  }
+  
+  nav a:hover {
+    text-decoration: underline;
+  }
+  
+
+/* ---------- SECTION TITLES ---------- */
+.section-title {
+  background: #ffe54d;
+  display: inline-block;
+  padding: 10px 20px;
+  margin: 30px;
+  border: 2px solid #111;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+/* ---------- HOME PAGE ---------- */
+.home-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.home-photo {
+  width: 100%;
+  max-width: 900px;
+  display: block;
+  margin: 20px auto;
+}
+
+.gray-box {
+  background: #dcdcdc;
+  padding: 25px;
+  margin: 30px;
+  border: 2px solid #444;
+}
+
+.gray-box h2 {
+  margin-bottom: 10px;
+}
+
+/* ---------- PROJECTS ---------- */
+.project-card {
+  background: #dcdcdc;
+  padding: 25px;
+  border: 2px solid #000;
+  margin: 25px 30px;
+}
+
+.project-card h3 {
+  font-size: 26px;
+  margin-bottom: 15px;
+}
+
+.project-card button {
+  background: #999;
+  border: none;
+  padding: 15px 40px;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.project-card button:hover {
+  background: #777;
+}
+
+/* ---------- CONTACT PAGE ---------- */
+.contact-box {
+  background: #dcdcdc;
+  border: 2px solid #111;
+  padding: 30px;
+  width: 80%;
+  margin: auto;
+}
+
+.contact-box label {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.contact-box input,
+.contact-box textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0 20px 0;
+  border: none;
+  background: #faf7f7;
+}
+
+.submit-btn {
+  background: #ffe54d;
+  border: 2px solid #111;
+  padding: 10px 25px;
+  font-size: 18px;
+  cursor: pointer;
+  float: right;
+}
+
+/* ---------- SOCIAL MEDIA ---------- */
+.social-header {
+  background: #f44336;
+  color: white;
+  text-align: center;
+  padding: 12px;
+  margin-top: 30px;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.social-row {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 25px 0;
+}
+
+.social-row img {
+  width: 55px;
+  cursor: pointer;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+  background: #4c97ff;
+  padding: 25px;
+  margin-top: 40px;
+  color: white;
+  text-align: center;
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
+}
+
+footer .footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 120px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+/* ---------- MOBILE STYLES ---------- */
+@media (max-width: 768px) {
+
+    /* Stack logo and nav links vertically, centered */
+    nav {
+      flex-direction: column;
+      gap: 15px;
+    }
+  
+    nav ul {
+      flex-direction: column;
+      gap: 8px;
+      align-items: center;
+    }
+  
+    nav a {
+      font-size: 22px;
+    }
+  
+    /* Center section titles and tighten margins */
+    .section-title {
+      display: block;
+      margin: 20px auto;
+      text-align: center;
+      font-size: 26px;
+    }
+  
+    /* Make main content boxes fit narrower screens better */
+    .home-container,
+    .project-card,
+    .contact-box {
+      width: 90%;
+      margin: 15px auto;
+    }
+  
+    .gray-box {
+      margin: 15px auto;
+    }
+  
+    /* Center the submit button on small screens */
+    .submit-btn {
+      float: none;
+      display: block;
+      margin: 20px auto 0 auto;
+    }
+  
+    /* Social icons wrap nicely */
+    .social-row {
+      flex-wrap: wrap;
+      gap: 25px;
+    }
+  
+    /* Footer links stacked */
+    footer .footer-links {
+      flex-direction: column;
+      gap: 10px;
+    }
+  }
+  
+  /* ---------- PROJECTS: THUMBNAIL ON RIGHT ---------- */
+.project-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #dcdcdc;
+  padding: 25px;
+  border: 2px solid #000;
+  margin: 25px 30px;
+  gap: 20px; /* space between text + image */
+}
+
+/* Left side text + button */
+.project-info {
+  flex: 1;
+}
+
+/* Right side thumbnail */
+.project-thumb {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border: 2px solid #000;
+  border-radius: 6px;
+}
+
+/* Button inside project card */
+.project-info button {
+  background: #999;
+  border: none;
+  padding: 15px 40px;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.project-info button:hover {
+  background: #777;
+}
+
+/* MOBILE: Stack vertically */
+@media (max-width: 768px) {
+  .project-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .project-thumb {
+    width: 100%;
+    height: 200px;
+  }
+}
+/* Project card hover */
+.project-card:hover {
+  background: #e6e6e6;                /* slightly lighter gray */
+  transform: translateY(-4px);        /* small lift */
+  transition: 0.2s ease;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+  cursor: pointer;
+}
+
+/* Thumbnail hover slight zoom */
+.project-card:hover .project-thumb {
+  transform: scale(1.05);
+  transition: 0.2s ease;
+}
+
+/* Button hover already exists, but make it smoother */
+.project-info button {
+  transition: background 0.2s ease;
+}
+.social-section {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.social-title {
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.social-icons img {
+  width: 36px;
+  height: 36px;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+  cursor: pointer;
+}
+
+.social-icons img:hover {
+  transform: scale(1.15);
+  opacity: 0.8;
+}
